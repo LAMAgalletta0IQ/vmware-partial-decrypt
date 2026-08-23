@@ -1,0 +1,7 @@
+57:vmx.encryptionType = "<redacted>"
+58:encryptedVM.guid = "<redacted>"
+59:vtpm.ekCSR = "<redacted>"
+60:vtpm.ekCRT = "<redacted>"
+61:vtpm.present = "<redacted>"
+155:encryption.keySafe = "<redacted>"
+156:encryption.data = "<redacted>"

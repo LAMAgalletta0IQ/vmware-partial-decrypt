@@ -1,0 +1,9 @@
+Total disk: 137.4 GB (268435456 sectors)
+
+Protective MBR sig 55aa, partition-0 type 0xee (0xEE => GPT)
+GPT: 128 entries of 128 bytes at LBA 2
+
+PART 0: EFI System             LBA 2048-411647    0.2 GB  fs=FAT (plaintext)  name='Basic data partition'
+PART 1: Microsoft Reserved     LBA 411648-444415    0.0 GB  fs=unknown (oem=b'\x00\x00\x00\x00\x00\x00\x00\x00')  name='Microsoft reserved partition'
+PART 2: Microsoft Basic Data   LBA 444416-266762239  136.4 GB  fs=NTFS (plaintext)  name='Basic data partition'
+PART 3: Windows Recovery       LBA 266762240-268431359    0.9 GB  fs=NTFS (plaintext)  name=''

@@ -1,0 +1,34 @@
+[D] EFI
+  [D] Boot
+  [D] Microsoft
+[D] System Volume Information
+  [D] FveDecryptedVolumeFolder
+  [D] _LIENT~1
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+  [D] ClientRecoveryPasswordRotation
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+  [D] ClientRecoveryPasswordRotation
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+  [D] ClientRecoveryPasswordRotation
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+  [D] ClientRecoveryPasswordRotation
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+  [D] ClientRecoveryPasswordRotation
+  [D] AadRecoveryPasswordDelete
+  [D] FveDecryptedVolumeFolder
+[f] $MBR  512
+[f] $FAT1  401,920
+[f] $FAT2  401,920
+[f] $OrphanFiles  0
+  [D] Boot
+    [f] bootx64.efi.{a24998d8-40c6-4854-9e94-10b50a49ab39}  3,055,456
+    [f] bootx64.efi  3,086,728
+  [D] Microsoft
+    [D] Boot
+      [f] bootmgfw.efi.{8de1387f-15f4-4004-a249-694d67808c0c}  3,055,456
+      [f] bootmgfw.efi  3,086,728
